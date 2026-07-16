@@ -1,0 +1,12 @@
+{
+  "store": "Panda Townmart",
+  "address": "Monivong Blvd, Phnom Penh",
+  "date": "20-06-2026",
+  "items": [
+    { "name": "Iced Coffee", "qty": 2, "price": 2.5 },
+    { "name": "Croissant", "qty": 1, "price": 1.75 },
+    { "name": "Notebook", "qty": 3, "price": 1.2 },
+    { "name": "Ice Cream", "qty": 1, "price": 4.99 }
+  ],
+  "taxRate": 0.1
+}
